@@ -1,9 +1,9 @@
 import streamlit as st
 import joblib
 import numpy as np
-import random  # A/B Testing ke liye random assign karne ke liye
+import random  #  for A/B Testing Random Asssign 
 
-# Saved scaler aur model ko load karna
+# Saved scaler and load model 
 scaler = joblib.load("scaler.pkl")
 model = joblib.load("best_model.pkl")
 
