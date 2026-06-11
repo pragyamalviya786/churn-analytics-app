@@ -1,24 +1,28 @@
-# Churn Analytics App
+# 🚀 ML Churn Prediction & Live A/B Testing App
 
-An interactive Streamlit web application that predicts customer churn using a Machine Learning model. This project helps businesses identify customers who are likely to leave their service so that retention strategies can be applied.
+An end-to-end Machine Learning web application built with Streamlit that predicts customer churn risk and automatically deploys a live A/B test campaign for targeted retention.
 
-## 🚀 Features
-- **User-Friendly Interface:** Built with Streamlit for a smooth UI experience.
-- **Real-Time Prediction:** Enter customer details (Age, Tenure, Monthly Charges, Gender) and get instant predictions.
-- **Machine Learning Powered:** Uses a pre-trained robust classifier model (`best_model.pkl`).
+---
 
-## 📁 Files Included
-- `churn_predictor.py`: The main Streamlit web application code.
-- `best_model.pkl`: Trained ML model for churn prediction.
-- `scaler.pkl`: Scaler used for data normalization.
-- `notebook.ipynb`: Jupyter Notebook containing data analysis and model training.
-- `requirements.txt`: List of dependencies required to run the project.
-- `customer_churn_data.csv`: The dataset used for training.
+## 📌 Project Features
 
-## 🛠️ Installation & Setup
-To run this project locally, follow these steps:
+* **ML Prediction:** Uses Scikit-Learn (`best_model.pkl`) to identify high-risk churn customers in real-time.
+* **Automated A/B Testing:** Dynamically splits high-risk customers into a 50-50 random sample:
+  * **Group A (Control):** Receives a Standard 10% Discount Coupon.
+  * **Group B (Test):** Receives a 1-Month Free Premium Upgrade.
+* **Production Simulation:** Tracks and logs real-time group allocations, simulating a data pipeline connected to a corporate database.
 
-1. Clone the repository or download the files.
-2. Open terminal in the project folder and install dependencies:
+---
+
+## 💻 Tech Stack
+* **Frontend:** Streamlit
+* **Machine Learning:** Scikit-Learn, NumPy, Joblib
+* **Experimentation:** Python Random Module
+
+---
+
+## 🚀 How to Run
+
+1. Navigate to the project directory:
    ```bash
-   pip install -r requirements.txt
+   cd customer_churn_prediction_project
